@@ -12,4 +12,4 @@ There's already a solution file configured to build with the above tools, all yo
 * "Build > Build Solution" or "Build > Rebuild Solution".
 
 ### Results:
-If built correctly the resulting executable files should be on the **/bin** folder.
+If built correctly the resulting executable files should be in the **/bin** folder.
