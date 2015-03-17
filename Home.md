@@ -6,10 +6,12 @@ Welcome to the LibXenoverse wiki!
 ### Tools
 * agdxml (todo)
 * cbsxml (todo)
+* cusxml (todo)
 * embpack (todo)
 * emddoubler (todo)
 * emdfbx (todo)
 * emmxml (todo)
+* emzpack (todo)
 * fbxemd (todo)
 
 ### Modding Tutorials
